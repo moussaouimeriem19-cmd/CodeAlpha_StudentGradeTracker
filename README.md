@@ -1,27 +1,19 @@
-# CodeAlpha_StudentGradeTracker
+# Student Grade Tracker
 
-Student Grade Tracker developed in Java as part of the **CodeAlpha Java Programming Virtual Internship**.
-
-- **Intern:** Kenza Moussaoui
-- **Student ID:** `CA/DF1/572890`
-- **Batch:** December 25, 2026 – January 25, 2027
-
-## Overview
-A Java application to input and manage student grades, compute average, highest, and lowest scores, and display a summary report.
+A console-based Java application developed as part of the **CodeAlpha** Java Programming Internship.
 
 ## Features
-- Add students and their grades
-- Store and manage records using `ArrayList` / arrays
-- Calculate average, highest, and lowest scores
-- Generate a formatted summary report
-- Console-based interface (extensible to GUI)
+- Add a student and their grade (0 - 100)
+- Display a summary report (list of students, average grade, highest grade, and lowest grade)
+- Exit the program cleanly
 
-## Planned Repository Structure
-```text
-CodeAlpha_StudentGradeTracker/
-├── src/
-│   ├── Student.java
-│   ├── GradeTracker.java
-│   └── Main.java
-├── screenshots/
-└── README.md
+## Project Structure
+- `Src/Student.java`: Student model (name and grade)
+- `Src/GradeTracker.java`: Manages the student list and calculates statistics
+- `Src/Main.java`: Interactive console menu
+
+## How to Compile and Run
+```bash
+javac Src/*.java
+java -cp Src Main
+```
